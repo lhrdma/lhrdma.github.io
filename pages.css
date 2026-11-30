@@ -331,7 +331,8 @@
 .news-card-media {
   margin: 0;
 }
-.news-card-media button {
+.news-card-media button,
+.news-card-media a {
   display: block;
   width: 100%;
   padding: 0;
@@ -341,7 +342,8 @@
   background: var(--white);
   cursor: zoom-in;
 }
-.news-card-media button:hover {
+.news-card-media button:hover,
+.news-card-media a:hover {
   border-color: var(--accent);
 }
 .news-card-media img {
@@ -368,20 +370,8 @@
 .news-lightbox::backdrop {
   background: rgb(9 20 38 / 85%);
 }
-.news-lightbox form {
-  display: flex;
-  justify-content: end;
-  margin-bottom: 8px;
-}
-.news-lightbox button {
-  min-height: 40px;
-  padding: 4px 16px;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: var(--paper);
-  color: var(--navy);
-  font: inherit;
-  cursor: pointer;
+html:has(.news-lightbox[open]) {
+  overflow: hidden;
 }
 .news-lightbox figure {
   margin: 0;
