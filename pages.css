@@ -358,7 +358,7 @@
   color: var(--muted);
   font-size: 12px;
 }
-.news-lightbox {
+.image-lightbox {
   max-width: min(94vw, 1200px);
   max-height: 94dvh;
   padding: 12px;
@@ -367,17 +367,17 @@
   background: var(--white);
   color: var(--ink);
 }
-.news-lightbox::backdrop {
+.image-lightbox::backdrop {
   background: rgb(9 20 38 / 85%);
 }
-html:has(.news-lightbox[open]) {
+html:has(.image-lightbox[open]) {
   overflow: hidden;
 }
-.news-lightbox figure {
+.image-lightbox figure {
   margin: 0;
   text-align: center;
 }
-.news-lightbox img {
+.image-lightbox img {
   display: block;
   width: min(86vw, 1120px);
   height: auto;
@@ -385,7 +385,7 @@ html:has(.news-lightbox[open]) {
   margin-inline: auto;
   object-fit: contain;
 }
-.news-lightbox figcaption {
+.image-lightbox figcaption {
   margin-top: 8px;
   font-size: 14px;
 }
@@ -763,4 +763,12 @@ html:has(.news-lightbox[open]) {
   .proto-app-label {
     font-size: 15px;
   }
+}
+
+main img[aria-haspopup="dialog"] {
+  cursor: zoom-in;
+}
+main img[role="button"]:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 5px;
 }
